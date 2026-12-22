@@ -2,13 +2,12 @@
 layout: page
 title: Gamedev Projects
 permalink: /projects/
-feature-img: "assets/img/sample_feature_img_3.png"
 hide: true
 ---
 
 Here is where you can find some of my Unity projects along with their respective project files. Feel free to check them out as well as have a little fun with the games. Alternatively you could check out [my Unity Play page](https://play.unity.com/u/nyx318) to access all the games directly.
 
-Note that most web browsers do not support WebGL content (try using Google Chrome or Microsoft Edge). If you encounter any bugs and/or have any suggestions or feedback, please contact me [here](https://forms.gle/za5hyQ4nHnz6FT7R6) and I will make sure to fix them at the earliest.
+Note that most web browsers do not support WebGL content (try using Google Chrome or Microsoft Edge). If you encounter any bugs and/or have any suggestions or feedback, please contact me [here](/contact/) and I will make sure to fix them at the earliest.
 
 **Note:** I will no longer be providing the source files for some projects, since the folders are simply too big to upload to GitHub.
 

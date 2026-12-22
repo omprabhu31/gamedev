@@ -2,7 +2,6 @@
 layout: page
 title: Gamedev
 permalink: /
-feature-img: "assets/img/sample_feature_img_3.png"
 hide: true
 ---
 
