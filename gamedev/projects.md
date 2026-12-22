@@ -88,8 +88,6 @@ Note that most web browsers do not support WebGL content (try using Google Chrom
 > <i>Made using Unity 2020.3.11f1</i>
 >
 > This was my second project as part of the [Unity Essentials pathway](https://learn.unity.com/pathway/unity-essentials) on Unity Learn. This project focuses a little more on programming in C# and how scripts can be used to modify game objects (in this case, we make a car move past the kitchen window). Further, it also explores the basics of real-time audio and its components, such as 3D spatial sound and the Doppler effect.
->
-> Check it out here: [Play the game](https://play.unity.com/mg/other/house-tour)
 
 > <h3>LEGO Microgame</h3>
 > <i>Made using Unity 2020.3.11f1</i>
