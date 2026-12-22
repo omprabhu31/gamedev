@@ -5,14 +5,22 @@
 		content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.theme_settings.description }}{% endif %}">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
+	<!-- Light is the default. Apply a saved dark choice before anything is drawn, so the page doesn't flash -->
+	<script>
+		document.documentElement.classList.remove('no-js');
+		try {
+			if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+		} catch (e) {}
+	</script>
+
 	<!-- CSS -->
-	<link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
+	<link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}?v={{ site.time | date: '%s' }}">
 
 	<!--Favicon-->
 	<link rel="shortcut icon" href="{{ site.baseurl }}/{{ site.theme_settings.favicon }}" type="image/x-icon">
 
 	<!-- Canonical -->
-	<link rel="canonical" href="{{ page.url | replace:'index.html','' | relative_url }}">
+	<link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
 
 	<!-- RSS -->
 	<link rel="alternate" type="application/atom+xml" title="{{ site.theme_settings.title }}"
@@ -24,8 +32,7 @@
 
 	<!-- Google Fonts -->
 	{% if site.theme_settings.google_fonts %}
-	<link href="//fonts.googleapis.com/css?family={{ site.theme_settings.google_fonts }}" rel="stylesheet"
-		type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family={{ site.theme_settings.google_fonts }}&display=swap" rel="stylesheet">
 	{% endif %}
 
 	<!-- KaTeX -->
@@ -38,18 +45,4 @@
 		crossorigin="anonymous"></script>
 	{% endif %}
 
-	<!-- Google Analytics -->
-	{% if site.theme_settings.google_analytics %}
-	<script>
-		(function (i, s, o, g, r, a, m) {
-		i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
-			(i[r].q = i[r].q || []).push(arguments)
-		}, i[r].l = 1 * new Date(); a = s.createElement(o),
-			m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
-		})(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-
-		ga('create', '{{ site.theme_settings.google_analytics }}', 'auto');
-		ga('send', 'pageview');
-	</script>
-	{% endif %}
 </head>

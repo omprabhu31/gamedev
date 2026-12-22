@@ -2,7 +2,6 @@
 layout: page
 title: Art & Animation
 permalink: /art/
-feature-img: "assets/img/sample_feature_img_3.png"
 hide: true
 ---
 
